@@ -10,7 +10,9 @@ plugins {
 }
 
 group = "org.vdaas.vald"
-archivesBaseName = "vald-client-java-example"
+base {
+    archivesName = "vald-client-java-example"
+}
 version = "0.0.1"
 description = "an example of the client library for Vald (https://github.com/vdaas/vald)."
 
